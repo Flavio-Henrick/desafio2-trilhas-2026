@@ -1,0 +1,10 @@
+{
+  "fonte": "https://download.inep.gov.br/microdados/microdados_enem_2023.zip",
+  "edicao": 2023,
+  "arquivo_origem": "microdados_enem_2023.zip",
+  "registros_fonte": 3933955,
+  "registros_amostra": 1000,
+  "semente": 42,
+  "metodo": "reservoir sampling uniforme sem reposicao; linhas preservadas",
+  "sha256_amostra": "3c84affb4acddf8ae9070676c3fe60ee8741b76c83fe88239861ec07899741a6"
+}
